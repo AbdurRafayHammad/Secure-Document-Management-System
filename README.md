@@ -1,4 +1,4 @@
-# SecureDocs - Secure Document Management System (CS3002)
+# SecureDocs - Secure Document Management System
 
 Flask + SQLite prototype. Documents are encrypted before they touch disk; sharing, revocation,
 integrity checking and a tamper-evident audit log are built in.
